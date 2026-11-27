@@ -1,0 +1,40 @@
+# Unity: generated folders. Never commit these.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# IDE and solution files (Unity regenerates them)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crash and OS files
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
