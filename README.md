@@ -1,6 +1,6 @@
-# Month 1: Flappy-style one-tap game
+# Stage 1: Flappy-style one-tap game
 
-The program repo for Month 1. It starts as an empty Unity project with our settings. After each class, that class's code and notes are added here and tagged with the class name (for example `W1C2`).
+The program repo for Stage 1. It starts as an empty Unity project with our settings. After each class, that class's code and notes are added here and tagged with the class ID (for example `W1C2`).
 
 ## Get started
 1. On GitHub, click **Fork** and create the fork under your own account.
@@ -14,10 +14,10 @@ The program repo for Month 1. It starts as an empty Unity project with our setti
 ## Where things go
 ```
 Assets/
-  _Project/    Your work: Scenes (Main, BugHunt), Scripts, Prefabs, Sprites
+  _Project/    Your work: Scenes, Scripts, Prefabs, Sprites
   Demos/       Our class code, one folder per class. Read it; don't edit it
   Settings/    Render pipeline and input settings (leave as is)
-Docs/          Recaps, the weekly assignment and readings, one folder per week
+Docs/          Recaps and readings, one folder per week
 ```
 If Sync fork reports a conflict in one of our files, keep our version.
 
